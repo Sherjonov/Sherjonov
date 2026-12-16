@@ -1,0 +1,317 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+<title>Abduaziz • 16.12.2026 dagi GitHub faolligi asosida yaratilgan animatsiya</title>
+<style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<defs>
+  <linearGradient id="night" x1="0" x2="0" y1="0" y2="1"><stop offset="0.000" stop-color="#141936"/><stop offset="0.333" stop-color="#27285b"/><stop offset="0.667" stop-color="#373270"/><stop offset="1.000" stop-color="#885c9e"/></linearGradient>
+  <linearGradient id="flight" x1="0" x2="1" y1="0" y2="0"><stop offset="0.000" stop-color="#55f9ce"/><stop offset="0.333" stop-color="#69caff"/><stop offset="0.667" stop-color="#b195ff"/><stop offset="1.000" stop-color="#ffb784"/></linearGradient>
+  <radialGradient id="mist"><stop stop-color="#7e6fff" stop-opacity=".35"/><stop offset="1" stop-color="#6565fb" stop-opacity="0"/></radialGradient>
+  <linearGradient id="tail"><stop stop-color="#91eeff" stop-opacity="0"/><stop offset="1" stop-color="#d8f9ff"/></linearGradient>
+  <rect id="day" x="-7.2" y="-7.2" width="14.4" height="14.4" rx="3.6"/>
+  <g id="half"><use href="#day"/><use href="#day" y="17.6"/><use href="#day" y="35.2"/><use href="#day" y="52.8"/></g>
+  <g id="week"><use href="#half"/><use href="#day" y="70.4"/><use href="#day" y="88"/><use href="#day" y="105.6"/></g>
+  <clipPath id="clip"><rect width="1000" height="300" rx="25"/></clipPath>
+  <filter id="glow" x="-55%" y="-50%" width="210%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<style>
+  .pulse,.calendar,.letters{animation-duration:16s;animation-delay:var(--delay);animation-iteration-count:infinite;animation-timing-function:linear}
+  .letters{animation-name:spell;transform-origin:0 53px}
+  .calendar{animation-name:fade;opacity:.3}
+  .pulse{animation-name:beam;opacity:0;transform-origin:0 53px}
+  .plane{offset-path:path('M-55 164 C37 164 38 117 130 117 S223 201 315 201 408 117 500 117 593 201 685 201 778 117 870 117 963 164 1055 164');offset-rotate:auto;animation:sail 16s linear infinite}
+  .comet{animation:passing 16s ease-in-out infinite}
+  .aura{animation:breathe 16s ease-in-out infinite}
+  @keyframes spell{0%{opacity:0;transform:scale(.45) translateY(5px)}2.8%{opacity:1;transform:scale(1.07)}5%,55%{opacity:1;transform:scale(1)}62%,100%{opacity:0;transform:scale(.75) translateY(-7px)}}
+  @keyframes fade{0%,55%{opacity:.07}63%,96%{opacity:1}100%{opacity:.07}}
+  @keyframes beam{0%{opacity:.84;transform:scaleY(1.09)}5%{opacity:.2}9%,96%{opacity:0;transform:scaleY(1)}100%{opacity:.84;transform:scaleY(1.09)}}
+  @keyframes sail{0%{offset-distance:0%}41%,100%{offset-distance:100%}}
+  @keyframes passing{0%,42%,71%,100%{opacity:0}46%,63%{opacity:1}42%{transform:translate(0,0)}71%{transform:translate(1050px,-75px)}}
+  @keyframes breathe{0%,100%{opacity:.3}38%,60%{opacity:1}}
+  @media(prefers-reduced-motion: reduce){.plane,.comet{opacity:0}}
+</style>
+<g clip-path="url(#clip)">
+  <rect width="1000" height="300" fill="url(#night)"/>
+  <ellipse class="aura" cx="506" cy="170" rx="501" ry="170" fill="url(#mist)"/>
+  <g fill="#d3e4ff" opacity=".77" transform="translate(0 14) scale(1 .44)"><circle cx="81" cy="92" r="1.3" opacity="0.56"/><circle cx="449" cy="113" r="1.2" opacity="0.71"/><circle cx="129" cy="145" r="1.2" opacity="0.72"/><circle cx="302" cy="142" r="0.4" opacity="0.76"/><circle cx="469" cy="69" r="0.4" opacity="0.82"/><circle cx="71" cy="115" r="1.1" opacity="0.28"/><circle cx="193" cy="111" r="0.5" opacity="0.84"/><circle cx="613" cy="99" r="0.9" opacity="0.55"/><circle cx="25" cy="157" r="1.2" opacity="0.72"/><circle cx="364" cy="52" r="0.4" opacity="0.26"/><circle cx="482" cy="142" r="1.0" opacity="0.56"/><circle cx="525" cy="148" r="1.1" opacity="0.53"/><circle cx="848" cy="112" r="1.0" opacity="0.38"/><circle cx="259" cy="134" r="0.8" opacity="0.38"/><circle cx="815" cy="56" r="1.4" opacity="0.64"/><circle cx="859" cy="79" r="1.2" opacity="0.23"/><circle cx="301" cy="68" r="0.8" opacity="0.62"/><circle cx="366" cy="54" r="1.4" opacity="0.63"/><circle cx="482" cy="86" r="0.6" opacity="0.28"/><circle cx="209" cy="58" r="0.7" opacity="0.27"/><circle cx="107" cy="154" r="0.4" opacity="0.55"/><circle cx="930" cy="111" r="1.3" opacity="0.65"/><circle cx="815" cy="74" r="0.4" opacity="0.40"/><circle cx="933" cy="112" r="0.4" opacity="0.69"/><circle cx="489" cy="90" r="1.2" opacity="0.83"/><circle cx="338" cy="141" r="0.8" opacity="0.31"/><circle cx="930" cy="99" r="1.1" opacity="0.30"/><circle cx="390" cy="141" r="1.2" opacity="0.60"/><circle cx="210" cy="148" r="0.9" opacity="0.49"/><circle cx="454" cy="144" r="0.8" opacity="0.76"/><circle cx="618" cy="82" r="0.4" opacity="0.53"/><circle cx="644" cy="139" r="0.9" opacity="0.64"/><circle cx="888" cy="112" r="0.4" opacity="0.64"/><circle cx="905" cy="147" r="0.9" opacity="0.34"/><circle cx="508" cy="91" r="1.3" opacity="0.61"/><circle cx="352" cy="63" r="0.6" opacity="0.29"/><circle cx="626" cy="48" r="0.9" opacity="0.53"/><circle cx="595" cy="69" r="1.4" opacity="0.76"/><circle cx="72" cy="154" r="1.2" opacity="0.49"/><circle cx="300" cy="103" r="1.2" opacity="0.74"/><circle cx="647" cy="80" r="0.8" opacity="0.71"/><circle cx="192" cy="158" r="0.7" opacity="0.85"/><circle cx="239" cy="150" r="1.2" opacity="0.69"/><circle cx="712" cy="64" r="0.8" opacity="0.26"/><circle cx="745" cy="145" r="1.1" opacity="0.76"/><circle cx="491" cy="132" r="1.5" opacity="0.62"/><circle cx="506" cy="52" r="0.8" opacity="0.66"/><circle cx="229" cy="64" r="1.0" opacity="0.39"/><circle cx="431" cy="73" r="1.1" opacity="0.33"/><circle cx="85" cy="62" r="0.4" opacity="0.26"/><circle cx="570" cy="78" r="0.5" opacity="0.52"/><circle cx="416" cy="111" r="0.7" opacity="0.52"/><circle cx="313" cy="100" r="0.8" opacity="0.79"/><circle cx="459" cy="50" r="1.2" opacity="0.57"/><circle cx="726" cy="110" r="0.4" opacity="0.72"/><circle cx="683" cy="119" r="0.9" opacity="0.38"/><circle cx="504" cy="103" r="1.2" opacity="0.38"/><circle cx="382" cy="162" r="1.2" opacity="0.43"/></g>
+  <path d="M0 281L86 243 121 256 158 237 229 265 287 250 380 278 441 263 494 276 573 245 613 259 693 228 735 251 780 233 861 255 944 237 1000 261V300H0Z" fill="#493b83"/>
+  <path d="M0 257L43 238 110 277 147 266 185 275 260 242 343 276 386 266 460 288 526 266 562 281 649 256 714 271 744 263 818 281 878 249 906 262 966 233 1000 246V300H0Z" fill="#242656"/>
+  <path d="M0 259Q106 292 171 276T373 285 606 291 803 279 1000 254V300H0Z" fill="#141939"/>
+  <rect width="1000" height="51" fill="#fff" opacity=".055"/>
+  <path d="M0 51h1000" stroke="#f6eaff" opacity=".19"/><circle cx="32" cy="25" r="7" fill="#ff6059" stroke="#160526" stroke-opacity=".13"/><circle cx="55.45" cy="25" r="7" fill="#ffbd46" stroke="#160526" stroke-opacity=".13"/><circle cx="78.9" cy="25" r="7" fill="#28c942" stroke="#160526" stroke-opacity=".13"/>
+  <text x="500" y="33" font-size="21" font-weight="600" fill="#fff" text-anchor="middle">GitHub faolligi</text>
+  <text x="968" y="32" fill="#ced7ff" text-anchor="end" font-size="16">16.12.2026</text>
+  <g class="comet"><path d="M-175 149L0 111" stroke="url(#tail)" stroke-width="2"/><circle cy="111" r="3.2" fill="#fff"/></g>
+  <g fill="#d5dcff" font-size="13" font-weight="500"><text x="36" y="82">Dek</text><text x="90" y="82">Yan</text><text x="178" y="82">Fev</text><text x="248" y="82">Mar</text><text x="335" y="82">Apr</text><text x="406" y="82">May</text><text x="494" y="82">Iyun</text><text x="564" y="82">Iyul</text><text x="635" y="82">Avg</text><text x="723" y="82">Sen</text><text x="793" y="82">Okt</text><text x="882" y="82">Noy</text><text x="935" y="82">Dek</text></g>
+  <g transform="translate(42.4 104)" style="--delay:-15.424s" fill="#64f7cb">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    
+  </g>
+  <g transform="translate(60 104)" style="--delay:-15.320s" fill="#64f7cb">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="calendar"><use href="#day" y="52.8" fill="#46b8a0"/><use href="#day" y="70.4" fill="#4decbd"/></g>
+  </g>
+  <g transform="translate(77.6 104)" style="--delay:-15.216s" fill="#64f7cb">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="calendar"><use href="#day" y="35.2" fill="#46b8a0"/></g>
+  </g>
+  <g transform="translate(95.2 104)" style="--delay:-15.112s" fill="#64f7cb">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="17.6"/><use href="#day" y="35.2"/><use href="#day" y="52.8"/><use href="#day" y="70.4"/><use href="#day" y="88.0"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(112.8 104)" style="--delay:-15.008s" fill="#64f7cb">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="17.6"/><use href="#day" y="52.8"/></g>
+  </g>
+  <g transform="translate(130.4 104)" style="--delay:-14.904s" fill="#64f7cb">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="52.8"/></g>
+  </g>
+  <g transform="translate(148 104)" style="--delay:-14.800s" fill="#64f7cb">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="17.6"/><use href="#day" y="52.8"/></g>
+  </g>
+  <g transform="translate(165.6 104)" style="--delay:-14.696s" fill="#5ce3ff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="calendar"><use href="#day" y="52.8" fill="#46b8a0"/></g><g class="letters"><use href="#day" y="17.6"/><use href="#day" y="35.2"/><use href="#day" y="52.8"/><use href="#day" y="70.4"/><use href="#day" y="88.0"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(183.2 104)" style="--delay:-14.592s" fill="#5ce3ff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    
+  </g>
+  <g transform="translate(200.8 104)" style="--delay:-14.488s" fill="#5ce3ff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="17.6"/><use href="#day" y="35.2"/><use href="#day" y="52.8"/><use href="#day" y="70.4"/><use href="#day" y="88.0"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(218.4 104)" style="--delay:-14.384s" fill="#5ce3ff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="52.8"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(236 104)" style="--delay:-14.280s" fill="#5ce3ff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="52.8"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(253.6 104)" style="--delay:-14.176s" fill="#5ce3ff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="calendar"><use href="#day" y="17.6" fill="#46b8a0"/><use href="#day" y="70.4" fill="#46b8a0"/><use href="#day" y="88.0" fill="#4decbd"/></g><g class="letters"><use href="#day" y="0.0"/><use href="#day" y="52.8"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(271.2 104)" style="--delay:-14.072s" fill="#5ce3ff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="17.6"/><use href="#day" y="35.2"/><use href="#day" y="70.4"/><use href="#day" y="88.0"/></g>
+  </g>
+  <g transform="translate(288.8 104)" style="--delay:-13.968s" fill="#78bdff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    
+  </g>
+  <g transform="translate(306.4 104)" style="--delay:-13.864s" fill="#78bdff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="17.6"/><use href="#day" y="35.2"/><use href="#day" y="52.8"/><use href="#day" y="70.4"/><use href="#day" y="88.0"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(324 104)" style="--delay:-13.760s" fill="#78bdff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(341.6 104)" style="--delay:-13.656s" fill="#78bdff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(359.2 104)" style="--delay:-13.552s" fill="#78bdff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(376.8 104)" style="--delay:-13.448s" fill="#78bdff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="17.6"/><use href="#day" y="35.2"/><use href="#day" y="52.8"/><use href="#day" y="70.4"/><use href="#day" y="88.0"/></g>
+  </g>
+  <g transform="translate(394.4 104)" style="--delay:-13.344s" fill="#8f9dff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="calendar"><use href="#day" y="88.0" fill="#46b8a0"/></g>
+  </g>
+  <g transform="translate(412 104)" style="--delay:-13.240s" fill="#8f9dff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="17.6"/><use href="#day" y="35.2"/><use href="#day" y="52.8"/><use href="#day" y="70.4"/><use href="#day" y="88.0"/></g>
+  </g>
+  <g transform="translate(429.6 104)" style="--delay:-13.136s" fill="#8f9dff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="calendar"><use href="#day" y="52.8" fill="#46b8a0"/></g><g class="letters"><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(447.2 104)" style="--delay:-13.032s" fill="#8f9dff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="calendar"><use href="#day" y="0.0" fill="#46b8a0"/></g><g class="letters"><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(464.8 104)" style="--delay:-12.928s" fill="#8f9dff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(482.4 104)" style="--delay:-12.824s" fill="#8f9dff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="17.6"/><use href="#day" y="35.2"/><use href="#day" y="52.8"/><use href="#day" y="70.4"/><use href="#day" y="88.0"/></g>
+  </g>
+  <g transform="translate(500 104)" style="--delay:-12.720s" fill="#8f9dff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    
+  </g>
+  <g transform="translate(517.6 104)" style="--delay:-12.616s" fill="#b8a0ff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="calendar"><use href="#day" y="105.6" fill="#46b8a0"/></g><g class="letters"><use href="#day" y="17.6"/><use href="#day" y="35.2"/><use href="#day" y="52.8"/><use href="#day" y="70.4"/><use href="#day" y="88.0"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(535.2 104)" style="--delay:-12.512s" fill="#b8a0ff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="17.6"/><use href="#day" y="52.8"/></g>
+  </g>
+  <g transform="translate(552.8 104)" style="--delay:-12.408s" fill="#b8a0ff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="52.8"/></g>
+  </g>
+  <g transform="translate(570.4 104)" style="--delay:-12.304s" fill="#b8a0ff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="17.6"/><use href="#day" y="52.8"/></g>
+  </g>
+  <g transform="translate(588 104)" style="--delay:-12.200s" fill="#b8a0ff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="17.6"/><use href="#day" y="35.2"/><use href="#day" y="52.8"/><use href="#day" y="70.4"/><use href="#day" y="88.0"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(605.6 104)" style="--delay:-12.096s" fill="#b8a0ff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    
+  </g>
+  <g transform="translate(623.2 104)" style="--delay:-11.992s" fill="#b8a0ff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="88.0"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(640.8 104)" style="--delay:-11.888s" fill="#d39aff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="70.4"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(658.4 104)" style="--delay:-11.784s" fill="#d39aff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="52.8"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(676 104)" style="--delay:-11.680s" fill="#d39aff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="35.2"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(693.6 104)" style="--delay:-11.576s" fill="#d39aff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="17.6"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(711.2 104)" style="--delay:-11.472s" fill="#d39aff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    
+  </g>
+  <g transform="translate(728.8 104)" style="--delay:-11.368s" fill="#d39aff">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(746.4 104)" style="--delay:-11.264s" fill="#ffaac8">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(764 104)" style="--delay:-11.160s" fill="#ffaac8">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="17.6"/><use href="#day" y="35.2"/><use href="#day" y="52.8"/><use href="#day" y="70.4"/><use href="#day" y="88.0"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(781.6 104)" style="--delay:-11.056s" fill="#ffaac8">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(799.2 104)" style="--delay:-10.952s" fill="#ffaac8">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(816.8 104)" style="--delay:-10.848s" fill="#ffaac8">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="calendar"><use href="#day" y="105.6" fill="#46b8a0"/></g>
+  </g>
+  <g transform="translate(834.4 104)" style="--delay:-10.744s" fill="#ffaac8">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="letters"><use href="#day" y="0.0"/><use href="#day" y="88.0"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(852 104)" style="--delay:-10.640s" fill="#ffaac8">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="calendar"><use href="#day" y="105.6" fill="#46b8a0"/></g><g class="letters"><use href="#day" y="0.0"/><use href="#day" y="70.4"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(869.6 104)" style="--delay:-10.536s" fill="#ffc992">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="calendar"><use href="#day" y="105.6" fill="#4decbd"/></g><g class="letters"><use href="#day" y="0.0"/><use href="#day" y="52.8"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(887.2 104)" style="--delay:-10.432s" fill="#ffc992">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="calendar"><use href="#day" y="0.0" fill="#a3ffce"/><use href="#day" y="17.6" fill="#a3ffce"/><use href="#day" y="35.2" fill="#4decbd"/><use href="#day" y="52.8" fill="#a3ffce"/><use href="#day" y="70.4" fill="#4decbd"/></g><g class="letters"><use href="#day" y="0.0"/><use href="#day" y="35.2"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(904.8 104)" style="--delay:-10.328s" fill="#ffc992">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="calendar"><use href="#day" y="17.6" fill="#46b8a0"/></g><g class="letters"><use href="#day" y="0.0"/><use href="#day" y="17.6"/><use href="#day" y="105.6"/></g>
+  </g>
+  <g transform="translate(922.4 104)" style="--delay:-10.224s" fill="#ffc992">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="calendar"><use href="#day" y="17.6" fill="#46b8a0"/><use href="#day" y="35.2" fill="#4decbd"/><use href="#day" y="88.0" fill="#4decbd"/><use href="#day" y="105.6" fill="#4decbd"/></g>
+  </g>
+  <g transform="translate(940 104)" style="--delay:-10.120s" fill="#ffc992">
+    <use href="#week" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#week"/>
+    <g class="calendar"><use href="#day" y="88.0" fill="#4decbd"/></g>
+  </g>
+  <g transform="translate(957.6 104)" style="--delay:-10.016s" fill="#ffc992">
+    <use href="#half" opacity=".14" fill="#a4bffe"/>
+    <use class="pulse" href="#half"/>
+    <g class="calendar"><use href="#day" y="0.0" fill="#46b8a0"/><use href="#day" y="35.2" fill="#46b8a0"/><use href="#day" y="52.8" fill="#a3ffce"/></g>
+  </g>
+  <g class="plane">
+    <ellipse fill="#8addff" opacity=".72" rx="29" ry="17" filter="url(#glow)"/>
+    <path d="M-139 0H-14" stroke="url(#tail)" stroke-width="3"/>
+    <g fill="#fff"><circle cx="-58" cy="8" r="1.8"/><circle cx="-39" cy="-6" r="2.4"/><circle cx="-76" cy="-11" r="1.5"/></g>
+    <path fill="#faffff" d="M-32-15 32 0-32 16-17 1Z"/><path fill="#a3caff" d="M-32 16 32 0-17 1Z"/><path fill="#7093e5" d="M-17 1 32 0-14 6-19 13Z"/><path fill="#d8f6ff" d="M-19 13-14 6 32 0Z"/>
+  </g>
+</g>
+<rect x="1" y="1" width="998" height="298" rx="24" fill="none" stroke="#7478a5" stroke-opacity=".35"/>
+</svg>
