@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350">
+<title>Abduaziz Sherjonov — Web developer and Python bot builder</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#111927"/><stop offset="1" stop-color="#080c15"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#3965ff" stop-opacity=".47"/><stop offset="1" stop-color="#3965ff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ink"><stop stop-color="#e1ff89"/><stop offset="1" stop-color="#71f4c2"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8cafff" stroke-opacity=".15"/></pattern>
+  <clipPath id="round"><rect width="920" height="350" rx="24"/></clipPath>
+</defs>
+<style>
+  .orbit { transform-origin: 706px 166px; animation: spin 16s linear infinite; }
+  .trace { animation: dash 5s linear infinite; }
+  .cursor { animation: pulse 2.2s ease-in-out infinite; }
+  .core { transform-origin: 706px 166px; animation: breathe 4s ease-in-out infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes dash { to { stroke-dashoffset: -150; } }
+  @keyframes pulse { 50% { opacity: .3; } }
+  @keyframes breathe { 50% { transform: scale(1.09); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<g clip-path="url(#round)">
+  <rect width="920" height="350" fill="url(#bg)"/>
+  <ellipse cx="735" cy="135" rx="322" ry="260" fill="url(#halo)"/>
+  <rect x="480" width="440" height="350" fill="url(#grid)"/>
+  <path d="M486 69H882M486 260H882M527 42V290M851 42V290" stroke="#809dff" opacity=".19" fill="none"/>
+  <g fill="none" stroke="#889eff">
+    <circle cx="706" cy="166" r="117" opacity=".32" stroke-dasharray="2 7"/>
+    <circle cx="706" cy="166" r="96" opacity=".42"/>
+    <circle cx="706" cy="166" r="71" opacity=".5"/>
+    <path class="trace" d="M610 166a96 96 0 0 1 192 0a96 96 0 0 1-192 0" stroke="#bcff91" stroke-width="2" stroke-linecap="round" stroke-dasharray="38 262"/>
+  </g>
+  <g class="orbit"><circle cx="706" cy="70" r="8" fill="#c8ff89" opacity=".23"/><circle cx="706" cy="70" r="3.5" fill="#dfff95"/><circle cx="706" cy="262" r="4" fill="#97aaff"/></g>
+  <g class="core">
+    <path d="M706 117L751 142V190L706 216L661 190V142Z" fill="#111c38" stroke="#9cb3ff" stroke-width="2"/>
+    <path d="M661 142L706 167L751 142M706 167V216" fill="none" stroke="#4a67a4"/>
+    <path d="M691 153l-11 12 11 12m30-24 11 12-11 12m-11-28-9 32" fill="none" stroke="url(#ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="49" y="67" fill="#caff91" font-family="monospace" font-size="17" font-weight="700" letter-spacing="2.5">WEB DEVELOPER</text>
+  <text x="45" y="136" fill="#f1f5ff" font-family="system-ui, sans-serif" font-size="62" font-weight="800" letter-spacing="-3">Abduaziz</text>
+  <text x="45" y="202" fill="url(#ink)" font-family="system-ui, sans-serif" font-size="66" font-weight="800" letter-spacing="-3">Sherjonov</text>
+  <text x="49" y="246" fill="#b7c7e0" font-family="monospace" font-size="17">JavaScript web apps / Python bots</text>
+  <path d="M49 278H871" stroke="#7894cb" opacity=".35"/>
+  <circle class="cursor" cx="54" cy="308" r="4.5" fill="#caff91"/>
+  <g fill="#d1dcf2" font-family="monospace" font-size="15" font-weight="700"><text x="70" y="313">2+ YEARS OF EXPERIENCE</text><text x="871" y="313" text-anchor="end">UZBEKISTAN</text></g>
+</g>
+<rect x=".5" y=".5" width="919" height="349" rx="24" fill="none" stroke="#354867"/>
+</svg>
