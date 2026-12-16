@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./alpine.svg" alt="Abduaziz Sherjonov — web developer, Telegram botlar. 2+ yil tajriba. O‘zbekiston." />
+  <img width="100%" src="./alpine.svg?v=2" alt="Sherjonov Abdauziz · Full Stack Developer · 2+ yillik tajriba · O‘zbekiston" />
 </p>
 
 <p align="center">
@@ -12,9 +12,9 @@
 
 ### Men haqimda
 
-Ikki yildan ortiq vaqtdan beri veb-saytlar va Telegram botlar yarataman. JavaScript va React bilan interfeyslar quraman, Python bilan esa kundalik ishlarni avtomatlashtiraman.
+**2+ yillik tajribam bor.** Full Stack dasturchiman. React va Tailwind CSS bilan interfeyslar yarataman, Python va Node.js bilan server qismini yozaman. Ma’lumotlar bazasi bilan ishlashda SQL’dan foydalanaman.
 
-Masalan, **Reminder Bot** uch tilda eslatma yuboradi va xarajatlarni hisoblaydi. **WebMakerUz** orqali mijoz saytga buyurtma beradi va javobni Telegramning o‘zida oladi.
+Telegram botlarimdan biri **Reminder Bot** uch tilda eslatma yuboradi va xarajatlarni hisoblaydi. **WebMakerUz** orqali esa mijoz saytga buyurtma berib, javobni Telegramning o‘zida oladi.
 
 <img width="100%" src="./toolbox.svg" alt="Texnologiyalar — Python, JavaScript, HTML5, CSS3, SCSS, Git, React, Node.js, Three.js, Tailwind CSS, SQLite va GitHub" />
 
@@ -26,5 +26,15 @@ Masalan, **Reminder Bot** uch tilda eslatma yuboradi va xarajatlarni hisoblaydi.
 </p>
 
 <p align="center">
-  <img width="100%" src="./flight.svg" alt="2026-yil 16-dekabrdagi GitHub faolligim asosida ishlangan animatsiya. Qog‘oz samolyot uchganida kataklardan ABDUAZIZ yozuvi hosil bo‘ladi." />
+  <img width="100%" src="./flight.svg?v=2" alt="Sherjonov Abdauziz · Full Stack · Python, CSS, HTML, JS, SQL, Tailwind, React, Node.js, Three.js, Git, SCSS" />
 </p>
+
+### Yangiliklar
+
+- **16-dekabr, 2026** · Ochiq GitHub faolligim asosida ilon o‘yinini yaratdim. O‘yin maydoni har kuni yangilanadi.
+- **11-dekabr, 2026** · [Reminder Bot](https://github.com/Sherjonov/Reminder_Bot/commits/main/) uchun ikkita yangilanish chiqardim.
+- **26-oktabr, 2026** · Saytlarga buyurtma qabul qiladigan [WebMakerUz](https://github.com/Sherjonov/WebMakerUz_Bot/commits/main/) botini yangiladim.
+
+<a href="https://github.com/Sherjonov/Sherjonov/archive/refs/heads/activity.zip"><img width="100%" src="https://raw.githubusercontent.com/Sherjonov/Sherjonov/activity/activity.svg" alt="Ochiq GitHub faolligim asosidagi ilon o‘yini. Har bir rangli katak bir faol kunga teng. O‘yinni yuklash uchun bosing." /></a>
+
+<p align="center"><a href="https://github.com/Sherjonov/Sherjonov/archive/refs/heads/activity.zip"><strong>Ilon o‘yinini yuklab olish (ZIP)</strong></a><br />Arxivni oching va <code>snake.html</code> faylini brauzerda ishga tushiring.</p>
