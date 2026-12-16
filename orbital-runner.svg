@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="234" viewBox="0 0 920 234">
+<title>Orbital Runner — a spacecraft racing on a luminous orbital track</title>
+<defs>
+  <linearGradient id="space"><stop stop-color="#111b30"/><stop offset="1" stop-color="#080d19"/></linearGradient>
+  <radialGradient id="planet" cx=".34" cy=".26" r=".75"><stop stop-color="#718dff"/><stop offset=".47" stop-color="#354abb"/><stop offset="1" stop-color="#101e55"/></radialGradient>
+  <linearGradient id="track"><stop stop-color="#5367f0"/><stop offset=".58" stop-color="#81f6d0"/><stop offset="1" stop-color="#c9ff83"/></linearGradient>
+  <clipPath id="panel"><rect width="920" height="234" rx="20"/></clipPath>
+</defs>
+<style>
+  .ship, .chaser { offset-path: path('M354 164 C359 113 480 67 615 60 C745 53 856 78 859 116 C862 157 733 188 597 185 C457 182 350 175 354 164 Z'); offset-rotate: auto; animation: lap 7s linear infinite; }
+  .chaser { animation-delay: -.65s; }
+  .scan { animation: flow 10s linear infinite; }
+  .star { animation: twinkle 4s ease-in-out infinite; }
+  @keyframes lap { to { offset-distance: 100%; } }
+  @keyframes flow { to { stroke-dashoffset: -88; } }
+  @keyframes twinkle { 50% { opacity: .12; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<g clip-path="url(#panel)">
+  <rect width="920" height="234" fill="url(#space)"/>
+  <g fill="#b0c6ff"><circle class="star" style="animation-delay:0s" cx="337" cy="23" r="2" opacity="0.65"/>
+  <circle class="star" style="animation-delay:-0.37s" cx="464" cy="106" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-0.74s" cx="591" cy="189" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-1.1099999999999999s" cx="718" cy="82" r="1" opacity="0.65"/>
+  <circle class="star" style="animation-delay:-1.48s" cx="845" cy="165" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-1.85s" cx="406" cy="58" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-2.2199999999999998s" cx="533" cy="141" r="1" opacity="0.65"/>
+  <circle class="star" style="animation-delay:-2.59s" cx="660" cy="34" r="2" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-2.96s" cx="787" cy="117" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:0s" cx="348" cy="200" r="1" opacity="0.65"/>
+  <circle class="star" style="animation-delay:-0.37s" cx="475" cy="93" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-0.74s" cx="602" cy="176" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-1.1099999999999999s" cx="729" cy="69" r="1" opacity="0.65"/>
+  <circle class="star" style="animation-delay:-1.48s" cx="856" cy="152" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-1.85s" cx="417" cy="45" r="2" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-2.2199999999999998s" cx="544" cy="128" r="1" opacity="0.65"/>
+  <circle class="star" style="animation-delay:-2.59s" cx="671" cy="21" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-2.96s" cx="798" cy="104" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:0s" cx="359" cy="187" r="1" opacity="0.65"/>
+  <circle class="star" style="animation-delay:-0.37s" cx="486" cy="80" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-0.74s" cx="613" cy="163" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-1.1099999999999999s" cx="740" cy="56" r="2" opacity="0.65"/>
+  <circle class="star" style="animation-delay:-1.48s" cx="867" cy="139" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-1.85s" cx="428" cy="32" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-2.2199999999999998s" cx="555" cy="115" r="1" opacity="0.65"/>
+  <circle class="star" style="animation-delay:-2.59s" cx="682" cy="198" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-2.96s" cx="809" cy="91" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:0s" cx="370" cy="174" r="1" opacity="0.65"/>
+  <circle class="star" style="animation-delay:-0.37s" cx="497" cy="67" r="2" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-0.74s" cx="624" cy="150" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-1.1099999999999999s" cx="751" cy="43" r="1" opacity="0.65"/>
+  <circle class="star" style="animation-delay:-1.48s" cx="878" cy="126" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-1.85s" cx="439" cy="19" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-2.2199999999999998s" cx="566" cy="102" r="1" opacity="0.65"/>
+  <circle class="star" style="animation-delay:-2.59s" cx="693" cy="185" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-2.96s" cx="820" cy="78" r="2" opacity="0.4"/>
+  <circle class="star" style="animation-delay:0s" cx="381" cy="161" r="1" opacity="0.65"/>
+  <circle class="star" style="animation-delay:-0.37s" cx="508" cy="54" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-0.74s" cx="635" cy="137" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-1.1099999999999999s" cx="762" cy="30" r="1" opacity="0.65"/>
+  <circle class="star" style="animation-delay:-1.48s" cx="323" cy="113" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-1.85s" cx="450" cy="196" r="1" opacity="0.4"/>
+  <circle class="star" style="animation-delay:-2.2199999999999998s" cx="577" cy="89" r="2" opacity="0.65"/></g>
+  <path d="M43 191H877" stroke="#3b4e78"/>
+  <text x="43" y="63" font-family="monospace" font-size="15" fill="#c9ff83" letter-spacing="2">ANIMATED ARCADE SCENE</text>
+  <text x="41" y="112" font-family="system-ui, sans-serif" font-size="43" font-weight="800" letter-spacing="-1" fill="#f4f7ff">Orbital Runner</text>
+  <text x="44" y="142" font-family="monospace" font-size="15" fill="#a8bbde">A spacecraft on a neon circuit.</text>
+  <circle cx="625" cy="111" r="66" fill="#6285fc" opacity=".10"/>
+  <circle cx="625" cy="111" r="56" fill="url(#planet)" stroke="#798dff"/>
+  <path d="M574 91q45-15 102-1M569 108q63-18 111 2M573 127q48-14 103 2M589 146q40-10 69-3" fill="none" stroke="#adc4ff" opacity=".37" stroke-width="1.5"/>
+  <path d="M354 164 C359 113 480 67 615 60 C745 53 856 78 859 116 C862 157 733 188 597 185 C457 182 350 175 354 164 Z" fill="none" stroke="url(#track)" opacity=".23" stroke-width="9"/>
+  <path class="scan" d="M354 164 C359 113 480 67 615 60 C745 53 856 78 859 116 C862 157 733 188 597 185 C457 182 350 175 354 164 Z" fill="none" stroke="url(#track)" stroke-width="2" stroke-dasharray="6 5"/>
+  <g class="chaser"><circle r="4" fill="#8af9d4" opacity=".55"/></g>
+  <g class="ship"><path d="M-12-2L-29 0l17 2" fill="#8b91ff"/><path d="M14 0L-12-8l4 8-4 8Z" fill="#dcff9e" stroke="#e8ffbd" stroke-linejoin="round"/><path d="M-3 0h7" stroke="#162845" stroke-width="2" stroke-linecap="round"/></g>
+  <g font-family="monospace" font-size="13" fill="#96aed4"><text x="43" y="214">ORBITAL TRACK</text><text x="877" y="214" text-anchor="end">CONTINUOUS LOOP</text></g>
+</g>
+<rect x=".5" y=".5" width="919" height="233" rx="20" fill="none" stroke="#354867"/>
+</svg>
