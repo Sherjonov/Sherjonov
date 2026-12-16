@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sherjonov • Ilon o‘yini</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;color:#edf5ff;background:radial-gradient(ellipse at 30% 10%,#414397,transparent 69%),linear-gradient(142deg,#1a2344,#271844);font:16px system-ui,sans-serif}main{width:min(1180px,96%);background:#111930ee;border:1px solid #697cbd66;border-radius:24px;box-shadow:0 28px 70px #09112366;overflow:hidden}header,section,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header{padding:14px 22px;background:#ffffff0e}i{margin-right:36px;width:12px;height:12px;background:#ff665e;box-shadow:18px 0 #ffc458,36px 0 #49d392;border-radius:50%}header strong{font-size:16px}section,footer{padding:15px 22px}canvas{width:100%;display:block;padding:0 12px}h1{font-size:clamp(19px,3.5vw,32px);margin:0}b{color:#8dffcc;font-size:22px}small{color:#c4cff6;font-size:14px}button{color:white;background:#364675;border:none;border-radius:14px;padding:12px 18px;font:600 16px system-ui;cursor:pointer;touch-action:manipulation}button:hover{filter:brightness(1.17)}#go{background:#87f4cc;color:#112044}nav{gap:6px}nav button{font-size:22px;min-width:47px;padding:8px}p{margin:0}aside{padding:0 22px 20px;color:#bacbed;line-height:1.5}@media(max-width:700px){section,footer{padding:12px}nav{margin:auto}footer{justify-content:center}header small{display:none}aside{padding:8px 12px 15px;font-size:13px}canvas{padding:0 4px}}
+</style></head>
+<body><main><header><i></i><strong>Sherjonov Abdauziz</strong><small>2026-12-16</small></header>
+<section><h1>GitHub · Ilon o‘yini</h1><b id="count"></b></section>
+<canvas aria-label="Yillik GitHub faolligi asosidagi o‘yin maydoni"></canvas>
+<section><p id="status" aria-live="polite"></p><small>46 ta hissa · 17 faol kun</small></section>
+<footer><nav><button id="go">Boshlash</button><button id="reset">Qaytadan</button></nav><nav><button data-key="ArrowLeft" aria-label="Chapga">←</button><button data-key="ArrowUp" aria-label="Yuqoriga">↑</button><button data-key="ArrowDown" aria-label="Pastga">↓</button><button data-key="ArrowRight" aria-label="O‘ngga">→</button></nav></footer>
+<aside>Yo‘nalishni klaviatura yoki ekrandagi strelkalar bilan tanlang. Pauza uchun bo‘sh joy tugmasini bosing. Har bir rangli katak bir faol kunga teng.</aside>
+</main><script>(function playCalendar(board) {
+  const canvas = document.querySelector('canvas');
+  const pen = canvas.getContext('2d');
+  const label = document.querySelector('#count');
+  const status = document.querySelector('#status');
+  const toggle = document.querySelector('#go');
+  const arrows = {ArrowRight:[1,0],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowUp:[0,-1]};
+  let mode, snake, direction, turn, timer, food, score;
+  const cell = 26;
+  canvas.width = board.columns*cell;
+  canvas.height = 7*cell;
+  const matches = (a,b)=>a.x===b.x && a.y===b.y;
+  function drawTile(point,color,margin) {
+    pen.fillStyle=color;
+    pen.beginPath();
+    pen.roundRect(point.x*cell+margin,point.y*cell+margin,cell-2*margin,cell-2*margin,6);
+    pen.fill();
+  }
+  function paint() {
+    pen.clearRect(0,0,canvas.width,canvas.height);
+    for(let x=0;x<board.columns;x++) {
+      for(let y=0;y<7;y++) drawTile({x,y},'#2b3859',2);
+    }
+    for (const apple of food) drawTile(apple,apple.count>3?'#ffea92':'#6cf4b0',3);
+    snake.forEach((part,index)=>drawTile(part,'hsl('+(193+Math.min(96,index*8))+' 95% 74%)',1));
+    pen.save();
+    pen.translate((snake[0].x+.5)*cell,(snake[0].y+.5)*cell);
+    pen.rotate(Math.atan2(direction[1],direction[0]));
+    pen.fillStyle='#101d32';
+    for (const y of [-5,5]) {
+      pen.beginPath();
+      pen.arc(5,y,3,0,Math.PI*2);
+      pen.fill();
+    }
+    pen.restore();
+    label.textContent=score+' / '+board.food.length;
+  }
+  function setMode(next) {
+    clearInterval(timer);
+    mode=next;
+    const messages={ready:'Yashil va sariq kataklarni yig‘ing.',play:'Chetdan o‘tsangiz, qarshi tomondan chiqasiz.',pause:'Tanaffus',won:'Barcha faol kunlarni yig‘dingiz!',lost:'Ilon o‘ziga tegdi. Yana urinib ko‘ring.'};
+    status.textContent=messages[next];
+    toggle.textContent=next==='play'?'Pauza':next==='pause'?'Davom etish':next==='ready'?'Boshlash':'Qayta o‘ynash';
+    if(next==='play')timer=setInterval(step,170);
+  }
+  function reset() {
+    food=board.food.slice();
+    const starts=[];
+    for(let y=0;y<7;y++){
+      for(let x=3;x<board.columns-1;x++){
+        if(!food.some(p=>p.y===y && p.x<=x && p.x>x-4)) starts.push({x,y});
+      }
+    }
+    const first=starts[0] || {x:3,y:3};
+    snake=[0,1,2,3].map(i=>({x:first.x-i,y:first.y}));
+    food=food.filter(apple=>!snake.some(p=>matches(p,apple)));
+    score=board.food.length-food.length;
+    turn=direction=[1,0];
+    setMode('ready');
+    paint();
+  }
+  function step() {
+    direction=turn;
+    const next={x:(snake[0].x+direction[0]+board.columns)%board.columns,y:(snake[0].y+direction[1]+7)%7};
+    const found=food.findIndex(p=>matches(p,next));
+    const body=found<0?snake.slice(0,-1):snake;
+    if(body.some(p=>matches(p,next))) return setMode('lost');
+    if(found>=0){food.splice(found,1);score++;}
+    else snake.pop();
+    snake.unshift(next);
+    paint();
+    if(!food.length) setMode('won');
+  }
+  function switchPlay(){
+    if(mode==='won'||mode==='lost') reset();
+    setMode(mode==='play'?'pause':'play');
+  }
+  function steer(key) {
+    const [dx,dy]=arrows[key];
+    if(direction[0]!==-dx || direction[1]!==-dy)turn=[dx,dy];
+    if(mode==='ready'||mode==='pause')setMode('play');
+  }
+  toggle.onclick=switchPlay;
+  document.querySelector('#reset').onclick=reset;
+  for(const button of document.querySelectorAll('[data-key]')) button.onclick=()=>steer(button.dataset.key);
+  document.addEventListener('keydown',event=>{
+    if(event.code==='Space') {event.preventDefault();if(!event.repeat)switchPlay();}
+    if(arrows[event.key]){event.preventDefault();steer(event.key);}
+  });
+  document.addEventListener('visibilitychange',()=>{if(document.hidden && mode==='play')setMode('pause')});
+  reset();
+})({"columns":53,"labels":[{"x":2,"month":"Yan"},{"x":7,"month":"Fev"},{"x":11,"month":"Mar"},{"x":15,"month":"Apr"},{"x":19,"month":"May"},{"x":24,"month":"Iyun"},{"x":28,"month":"Iyul"},{"x":32,"month":"Avg"},{"x":37,"month":"Sen"},{"x":41,"month":"Okt"},{"x":46,"month":"Noy"},{"x":50,"month":"Dek"}],"food":[{"x":1,"y":3,"count":1},{"x":1,"y":4,"count":2},{"x":2,"y":2,"count":1},{"x":7,"y":3,"count":1},{"x":12,"y":1,"count":1},{"x":12,"y":4,"count":1},{"x":12,"y":5,"count":2},{"x":20,"y":5,"count":1},{"x":22,"y":3,"count":1},{"x":23,"y":0,"count":1},{"x":44,"y":6,"count":1},{"x":46,"y":6,"count":1},{"x":48,"y":0,"count":5},{"x":50,"y":1,"count":1},{"x":50,"y":2,"count":2},{"x":51,"y":5,"count":2},{"x":52,"y":3,"count":22}],"total":46,"date":"2026-12-16","lastDay":3});</script></body></html>
