@@ -70,6 +70,7 @@ function drawSnake(board) {
   const py = y => 111 + y*18;
   const route = path.map(([x,y],i)=>(i?'L':'M')+px(x)+' '+py(y)).join(' ');
   const seconds = Number(((path.length-1)*.148).toFixed(3));
+  const length = seconds + 1.85;
   const palette = ['#92ffcf','#71f4d9','#6cebff','#60d9ff','#73bcff','#829aff','#9884ff','#af80fc','#c387f5','#d88bfc','#eea4ff'];
   const body = palette.map((fill,i)=>`<g class="runner" style="animation-delay:${(i*.148).toFixed(3)}s"><rect x="-8.1" y="-8.1" width="16.2" height="16.2" rx="5" fill="${fill}"/></g>`).reverse().join('\n');
   const pickups = board.food.map(cell=>{
@@ -85,7 +86,6 @@ function drawSnake(board) {
   const cells = Array.from({length:board.columns},(_,i)=>`<use href="#${i===board.columns-1?'end':'week'}" x="${px(i)}"/>`).join('');
   const oneWeek = Array.from({length:7},(_,i)=>`<rect x="-7" y="${py(i)-7}" width="14" height="14" rx="4"/>`);
   const labels = board.labels.map(p=>`<text x="${px(p.x)-6}" y="85">${p.month}</text>`).join('');
-  const length = seconds+1.85;
   const moving = (seconds/length*100).toFixed(3);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="302" viewBox="0 0 1000 302" font-family="-apple-system,Segoe UI,Arial,sans-serif">
 <title>Sherjonov • GitHub faolligi • ${board.total} ta hissa</title>
