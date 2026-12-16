@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="408" viewBox="0 0 1000 408" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
-<title>Abduaziz Sherjonov • Web developer • Python, JavaScript, Telegram</title>
+<title>Sherjonov Abdauziz • Full Stack Developer</title>
 <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
 <defs>
   <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1"><stop offset="0.000" stop-color="#202e82"/><stop offset="0.250" stop-color="#675fc4"/><stop offset="0.500" stop-color="#d795cb"/><stop offset="0.750" stop-color="#ffbe95"/><stop offset="1.000" stop-color="#fdce99"/></linearGradient>
@@ -12,6 +12,9 @@
   <path id="pine" d="M0-100-5-81-3-82-10-68-5-71-14-56-8-58-18-42-11-44-21-26-13-28-25-8-5-12-3 3H3L5-11 24-6 13-26 20-22 12-43 17-40 8-57 13-54 5-70 9-68 3-82 5-80Z"/>
 </defs>
 <style>
+  .skill{opacity:0;animation:cycle 22s ease-in-out infinite}
+  @keyframes cycle{0%{opacity:0;transform:translateY(5px)}1.2%,7.8%{opacity:1;transform:translateY(0)}9.08%,100%{opacity:0;transform:translateY(-5px)}}
+  @media(prefers-reduced-motion:reduce){.skill:first-of-type{opacity:1}.skill:nth-of-type(2){opacity:1}}
   .stars{animation: shimmer 4s ease-in-out infinite alternate}
   .reflection{animation: tide 5s ease-in-out infinite alternate}
   .glide{offset-path:path('M503 160 C587 162 661 88 731 102 C785 112 811 70 904 72');offset-rotate:auto;offset-distance:66%;animation:fly 14s ease-in-out infinite}
@@ -133,9 +136,23 @@
   <g stroke="#fff" stroke-linecap="round" fill="none" stroke-width="2.3"><path d="M895 20q11-10 22 0m-18 4q7-6 14 0m-10 4q3-3 6 0"/><rect x="933" y="16" width="30" height="15" rx="4"/><path d="M967 22v3"/></g>
   <rect x="936" y="19" width="23" height="9" rx="2"/>
   <text x="55" y="113" font-size="23" font-weight="500" fill="#e4ebff">Salom, men</text>
-  <g font-size="79" font-weight="750" letter-spacing="-3.8"><text x="50" y="193">Abduaziz</text><text x="50" y="270">Sherjonov</text></g>
-  <text x="55" y="319" font-size="24" font-weight="500">Web developer  ·  Telegram botlar</text>
-  <text x="56" y="361" font-size="19" fill="#c7d9ff">2+ yil tajriba  /  O‘zbekiston</text></g>
+  <g font-size="79" font-weight="750" letter-spacing="-3.8"><text x="50" y="193">Sherjonov</text><text x="50" y="270">Abdauziz</text></g>
+  <g font-size="24" font-weight="600">
+    <text x="55" y="319">Full Stack Developer</text>
+    <path d="M310 300v23" stroke="#bdc9ed" stroke-opacity=".67" stroke-width="2"/>
+    <text x="329" y="319" class="skill" style="animation-delay:0s" fill="#a2f1ff">Python</text>
+    <text x="329" y="319" class="skill" style="animation-delay:2s" fill="#c3e1ff">CSS</text>
+    <text x="329" y="319" class="skill" style="animation-delay:4s" fill="#ffd59f">HTML</text>
+    <text x="329" y="319" class="skill" style="animation-delay:6s" fill="#ffeb90">JavaScript</text>
+    <text x="329" y="319" class="skill" style="animation-delay:8s" fill="#92ffdf">SQL</text>
+    <text x="329" y="319" class="skill" style="animation-delay:10s" fill="#93eeff">Tailwind CSS</text>
+    <text x="329" y="319" class="skill" style="animation-delay:12s" fill="#a4ecff">React</text>
+    <text x="329" y="319" class="skill" style="animation-delay:14s" fill="#c3f5bd">Node.js</text>
+    <text x="329" y="319" class="skill" style="animation-delay:16s" fill="#ffe8fc">Three.js</text>
+    <text x="329" y="319" class="skill" style="animation-delay:18s" fill="#ffbaae">Git</text>
+    <text x="329" y="319" class="skill" style="animation-delay:20s" fill="#ffc4e5">SCSS</text>
+  </g>
+  <text x="56" y="361" font-size="19" fill="#c7d9ff">2+ yillik tajriba  /  O‘zbekiston</text></g>
 </g>
 <rect x=".5" y=".5" width="999" height="407" rx="28" fill="none" stroke="#7c8cca" stroke-opacity=".4"/>
 </svg>
