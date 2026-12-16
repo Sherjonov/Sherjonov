@@ -1,0 +1,64 @@
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: '23 21 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'calendar.mjs'
+      - '.github/workflows/activity.yml'
+      - 'README.md'
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read public activity and build both versions
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api graphql -f query='
+            query {
+              user(login: "Sherjonov") {
+                contributionsCollection {
+                  contributionCalendar {
+                    weeks { contributionDays { date weekday contributionCount } }
+                  }
+                }
+              }
+            }' --jq '.data.user.contributionsCollection.contributionCalendar.weeks' | node calendar.mjs
+      - name: Verify both files before publication
+        shell: bash
+        run: |
+          python3 -c "import xml.etree.ElementTree as ET; ET.parse('dist/activity.svg')"
+          google-chrome --headless --disable-gpu --dump-dom "file://$PWD/dist/snake.html" > "$RUNNER_TEMP/game-preview.html"
+          grep -Eq 'id="count">[0-9]+ / [0-9]+' "$RUNNER_TEMP/game-preview.html"
+      - name: Publish only the game and animation to the activity branch
+        shell: bash
+        run: |
+          if git ls-remote --exit-code --heads origin activity > /dev/null; then
+            git fetch --depth=1 origin refs/heads/activity
+            git switch --create activity FETCH_HEAD
+          else
+            git switch --orphan activity
+          fi
+          cp dist/activity.svg dist/snake.html .
+          git add activity.svg snake.html
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh the contribution snake and game board'
+            git push origin HEAD:refs/heads/activity
+          fi
