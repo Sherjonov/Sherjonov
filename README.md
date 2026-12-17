@@ -12,6 +12,8 @@
 
 ### Men haqimda
 
+<img align="right" width="83" height="83" alt="Abduaziz Sherjonov" src="https://github.com/user-attachments/assets/8ad351e6-d8be-48ca-b84d-1f2e8d0ab4fc" />
+
 **2+ yillik tajribam bor.** Full Stack dasturchiman. React va Tailwind CSS bilan interfeyslar yarataman, Python va Node.js bilan server qismini yozaman. Ma’lumotlar bazasi bilan ishlashda SQL’dan foydalanaman.
 
 Telegram botlarimdan biri **Reminder Bot** uch tilda eslatma yuboradi va xarajatlarni hisoblaydi. **WebMakerUz** orqali esa mijoz saytga buyurtma berib, javobni Telegramning o‘zida oladi.
