@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="302" viewBox="0 0 1000 302" font-family="-apple-system,Segoe UI,Arial,sans-serif">
-<title>Sherjonov • GitHub faolligi • 47 ta hissa</title>
+<title>Sherjonov • GitHub faolligi • 48 ta hissa</title>
 <defs>
   <linearGradient id="night" x2="1" y2="1"><stop stop-color="#121730"/><stop offset=".54" stop-color="#1b2650"/><stop offset="1" stop-color="#342357"/></linearGradient>
   <linearGradient id="line"><stop stop-color="#65ffbe"/><stop offset=".52" stop-color="#71c4ff"/><stop offset="1" stop-color="#e4a6ff"/></linearGradient>
@@ -28,6 +28,7 @@
   @keyframes bite80{0%,69.869%{opacity:1}70.119%,93%{opacity:0}99%,100%{opacity:1}}
   @keyframes bite81{0%,70.742%{opacity:1}70.992%,93%{opacity:0}99%,100%{opacity:1}}
   @keyframes bite85{0%,74.236%{opacity:1}74.486%,93%{opacity:0}99%,100%{opacity:1}}
+  @keyframes bite87{0%,75.983%{opacity:1}76.233%,93%{opacity:0}99%,100%{opacity:1}}
   @keyframes bite88{0%,76.856%{opacity:1}77.106%,93%{opacity:0}99%,100%{opacity:1}}
   @keyframes ping{0%{opacity:1;transform:scale(.4)}2.8%,100%{opacity:0;transform:scale(1.6)}}
   @media(prefers-reduced-motion:reduce){*{animation:none!important}.runner{display:none}}
@@ -54,6 +55,7 @@
 <g transform="translate(916.6 129)" style="--eat:11.840s"><rect class="food" style="animation-name:bite80" x="-7" y="-7" width="14" height="14" rx="4" fill="#1eb793"/><circle class="ring" r="11" fill="none" stroke="#caff99" stroke-width="1.8"/></g>
 <g transform="translate(916.6 147)" style="--eat:11.988s"><rect class="food" style="animation-name:bite81" x="-7" y="-7" width="14" height="14" rx="4" fill="#30dbaa"/><circle class="ring" r="11" fill="none" stroke="#caff99" stroke-width="1.8"/></g>
 <g transform="translate(933.96 201)" style="--eat:12.580s"><rect class="food" style="animation-name:bite85" x="-7" y="-7" width="14" height="14" rx="4" fill="#30dbaa"/><circle class="ring" r="11" fill="none" stroke="#caff99" stroke-width="1.8"/></g>
+<g transform="translate(951.32 183)" style="--eat:12.876s"><rect class="food" style="animation-name:bite87" x="-7" y="-7" width="14" height="14" rx="4" fill="#1eb793"/><circle class="ring" r="11" fill="none" stroke="#caff99" stroke-width="1.8"/></g>
 <g transform="translate(951.32 165)" style="--eat:13.024s"><rect class="food" style="animation-name:bite88" x="-7" y="-7" width="14" height="14" rx="4" fill="#c0ff92"/><circle class="ring" r="11" fill="none" stroke="#caff99" stroke-width="1.8"/></g>
 <g clip-path="url(#field)"><g class="runner" style="animation-delay:1.480s"><rect x="-8.1" y="-8.1" width="16.2" height="16.2" rx="5" fill="#eea4ff"/></g>
 <g class="runner" style="animation-delay:1.332s"><rect x="-8.1" y="-8.1" width="16.2" height="16.2" rx="5" fill="#d88bfc"/></g>
@@ -69,5 +71,5 @@
 <g class="runner"><rect x="-9" y="-9" width="19" height="18" fill="#acffaf" rx="6"/><circle cx="4" cy="-4" r="2.3" fill="#0c213f"/><circle cx="4" cy="4" r="2.3" fill="#0c213f"/><path d="M10 0h5l3-2m-3 2 3 2" stroke="#ff8199" stroke-width="1.8" fill="none" stroke-linecap="round"/></g>
 </g>
 <path d="M40 247H960" stroke="url(#line)" opacity=".6"/>
-<g font-size="18" fill="#e2ebff"><text x="40" y="279">47 ta hissa   ·   17 faol kun</text><text x="960" y="279" text-anchor="end">17.12.2026</text></g>
+<g font-size="18" fill="#e2ebff"><text x="40" y="279">48 ta hissa   ·   18 faol kun</text><text x="960" y="279" text-anchor="end">17.12.2026</text></g>
 </g></svg>
